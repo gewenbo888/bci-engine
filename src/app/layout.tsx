@@ -34,6 +34,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
   alternates: { canonical: "/", languages: { en: "/", "zh-CN": "/", "x-default": "/" } },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Brain-Computer Interface Engine · 脑机接口引擎 — Neural Interfaces, Neural Decoding, Human-AI Symbiosis & Human-Machine Civilization" }],
     title: TITLE_EN,
     description:
       "From speech to writing to the internet, civilisation has externalised cognition. Brain-computer interfaces may be the next transition — a bilingual atlas of neural decoding, memory and sensory augmentation, human-AI symbiosis, brain-to-brain networks, neural ethics and post-biological minds.",
@@ -44,6 +45,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: TITLE_EN,
     description: "Brain-computer interfaces · neural decoding · memory & sensory augmentation · human-AI symbiosis · hive minds · neural privacy · post-biological civilization. A bilingual exploration of intelligence escaping the isolated brain.",
